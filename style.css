@@ -1,0 +1,147 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(73, 163, 0, 0.238);
+    font-family: sans-serif;
+}
+
+.upper-part{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.heading{
+    font-size: 64px;
+    color: #48A300;
+    text-align: center;
+    
+}
+
+.today{
+    color: #61481C;
+}
+
+.lower-part{
+    background-color: #FBFBFB;
+    max-width: 660px;
+    margin: 0 auto;
+    border-radius: 4px;
+    padding: 32px 48px;
+    box-shadow: 0px 0px 10px 10px rgba(0,0,0,0.1);
+}
+
+.description{
+    color: gray;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.progress-bar{
+    height: 30px;
+    background-color: rgba(72,163,0,0.1);
+    border-radius: 15px;
+}
+
+
+.progress{
+    color: white;
+    visibility: hidden;
+}
+.part-one{
+    background-color: #48A300;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    visibility: hidden;
+    width: 0rem;
+    transition: width 0.5s ease-in-out;
+    
+    
+}
+
+.warning{
+    color: red;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    visibility: hidden;
+}
+
+.goal{
+    border: 1px solid rgba(0, 0, 0, 0.158);
+    border-radius: 17px;
+    height: 82px;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+.check-box{
+    height: 24px;
+    width: 24px;
+    border: 2px solid rgba(97, 72, 28, 0.3);
+    border-radius: 50%;
+    /* margin-right: 15px; */
+    flex-shrink: 0;
+    cursor: pointer;
+
+}
+
+.input{
+    outline: none;
+    font-family: inherit;
+    border: none;
+    font-size: 16px;
+    /* flex-grow: 1; */
+    width: 100%;
+    padding-left: 25px;  
+    /* background-color: palevioletred; */
+    align-self: stretch;
+    
+
+}
+
+.input::placeholder{
+    color: #b9b1b1;
+}
+
+.motivation{
+    text-align: center;
+    font-weight: 600;
+    
+}
+
+.creator{
+    text-align: center;
+    margin-top: 20px;
+    color: gray;
+}
+
+.completedcheck{
+    background-image: url(./yes.png);
+    background-size: 24px 24px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.completed .input{
+    color: #48A300;
+    text-decoration: line-through;
+}
+
+.visible{
+    visibility: visible;
+}
+
+
+
+
+
+
